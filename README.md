@@ -3,8 +3,8 @@
  ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
 
 <h2>Description</h2>
-Project consists of a simple PowerShell script that walks the user through "zeroing out" (wiping) any drives that are connected to the system. The utility allows you to select the target disk and choose the number of passes that are performed. The PowerShell script will configure a diskpart script file based on the user's selections and then launch Diskpart to perform the disk sanitization.
-<br />
+In this video we're going to walk through  how to create an Active Directory home Lab Environment using  Oracle virtual Box, Configuring and running this lab will definitely help develop your understanding of how active directory and  window networking works, so I'd highly recommend  running through  it is a couple times, ask questions where stuff is unclear , and eventually try to build it on your own without watching . Please let me know if you have any questions!
+<br/>
 
 
 <h2>Languages and Utilities Used</h2>
